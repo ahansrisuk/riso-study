@@ -1,96 +1,91 @@
+@import url("https://fonts.googleapis.com/css2?family=Alice&family=Caveat:wght@400..700&family=Inconsolata:wght@200..900&display=swap");
+
 :root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
-
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
-
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  --black: #000000;
+  --bright-red: #f15060;
+  --blue: #0078bf;
+  --green: #00a95c;
+  --yellow: #ffe800;
+  --fluorescent-pink: #ff48b0;
+  --mint: #82d8d5;
+  --metallic-gold: #bb8b41;
+  --cornflower: #62a8e5;
+  --orange: #ff6c2f;
+  --orchid: #aa60bf;
+  --hunter-green: #407060;
+  --sunflower: #ffb511;
 }
 
-a {
-  font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
-}
-a:hover {
-  color: #535bf2;
+.bg-black {
+  background-color: var(--black);
 }
 
-body {
-  margin: 0;
-  display: flex;
-  place-items: center;
-  min-width: 320px;
-  min-height: 100vh;
+.bg-bright-red {
+  background-color: var(--bright-red);
 }
 
-h1 {
-  font-size: 3.2em;
-  line-height: 1.1;
+.bg-blue {
+  background-color: var(--blue);
 }
 
-#app {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+.bg-green {
+  background-color: var(--green);
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.vanilla:hover {
-  filter: drop-shadow(0 0 2em #3178c6aa);
+.bg-yellow {
+  background-color: var(--yellow);
 }
 
-.card {
-  padding: 2em;
+.bg-fluorescent-pink {
+  background-color: var(--fluorescent-pink);
 }
 
-.read-the-docs {
-  color: #888;
+.bg-mint {
+  background-color: var(--mint);
 }
 
-button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
-  background-color: #1a1a1a;
-  cursor: pointer;
-  transition: border-color 0.25s;
-}
-button:hover {
-  border-color: #646cff;
-}
-button:focus,
-button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
+.bg-metallic-gold {
+  background-color: var(--metallic-gold);
 }
 
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
-  }
-  a:hover {
-    color: #747bff;
-  }
-  button {
-    background-color: #f9f9f9;
-  }
+.bg-cornflower {
+  background-color: var(--cornflower);
+}
+
+.bg-orange {
+  background-color: var(--orange);
+}
+
+.bg-orchid {
+  background-color: var(--orchid);
+}
+
+.bg-hunter-green {
+  background-color: var(--hunter-green);
+}
+
+.bg-sunflower {
+  background-color: var(--sunflower);
+}
+
+.canvas {
+  border: 1px gray solid;
+  height: 700px;
+  width: 500px;
+}
+
+.inconsolata {
+  font-family: "Inconsolata";
+}
+
+.alfa-slab {
+  font-family: "Alfa Slab One";
+}
+
+.caveat {
+  font-family: "Caveat";
+}
+
+.alice {
+  font-family: "Alice";
 }
